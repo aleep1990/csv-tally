@@ -1,0 +1,21 @@
+{
+  "bin": {
+    "csv-tally": "src/cli.js"
+  },
+  "description": "Streaming CSV column tally: count value frequencies in one column of arbitrarily large files",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./src/tally.js"
+  },
+  "license": "MIT",
+  "main": "src/tally.js",
+  "name": "csv-tally",
+  "scripts": {
+    "benchmark": "node benchmark.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
